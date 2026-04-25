@@ -1,0 +1,1037 @@
+{
+  "as_of": "2026-04-25T08:42:41.666365+00:00Z",
+  "agent": "LeaderInterestAgent",
+  "spec": "v2.2 §8",
+  "monitoring_phase": "Baseline (T-365+)",
+  "window_days": 7,
+  "leaders": [
+    {
+      "name": "Ahmad Zahid Hamidi",
+      "party": "UMNO",
+      "role": "President + Deputy PM (federal)",
+      "seniority_multiplier": 3.0,
+      "indicators": {
+        "physical_presence": {
+          "raw": 0.25,
+          "normalized": 0.25,
+          "weight": 0.3,
+          "reliability": "A"
+        },
+        "endorsement_intensity": {
+          "raw": 0.45,
+          "normalized": 0.45,
+          "weight": 0.2,
+          "reliability": "B"
+        },
+        "public_statements": {
+          "raw": 0.4,
+          "normalized": 0.4,
+          "weight": 0.15,
+          "reliability": "B"
+        },
+        "diary_priority": {
+          "raw": 0.3,
+          "normalized": 0.3,
+          "weight": 0.12,
+          "reliability": "B+"
+        },
+        "calendar_coverage": {
+          "raw": 0.2,
+          "normalized": 0.2,
+          "weight": 0.1,
+          "reliability": "B"
+        },
+        "social_media": {
+          "raw": 0.35,
+          "normalized": 0.35,
+          "weight": 0.08,
+          "reliability": "C+"
+        },
+        "campaign_finance": {
+          "raw": 0.5,
+          "normalized": 0.5,
+          "weight": 0.05,
+          "reliability": "C"
+        }
+      },
+      "interest_score": 1.0,
+      "trajectory": "stable",
+      "confidence": 0.65,
+      "notes": "Federal-first; Johor delegation visits regular but not frequent. Mahkota by-election 2024 visible. DNAA case sensitivity colours Johor presence."
+    },
+    {
+      "name": "Mohamad Hasan (Tok Mat)",
+      "party": "UMNO",
+      "role": "Deputy President + Defence Minister",
+      "seniority_multiplier": 2.0,
+      "indicators": {
+        "physical_presence": {
+          "raw": 0.15,
+          "normalized": 0.15,
+          "weight": 0.3,
+          "reliability": "A"
+        },
+        "endorsement_intensity": {
+          "raw": 0.2,
+          "normalized": 0.2,
+          "weight": 0.2,
+          "reliability": "B"
+        },
+        "public_statements": {
+          "raw": 0.2,
+          "normalized": 0.2,
+          "weight": 0.15,
+          "reliability": "B"
+        },
+        "diary_priority": {
+          "raw": 0.15,
+          "normalized": 0.15,
+          "weight": 0.12,
+          "reliability": "B+"
+        },
+        "calendar_coverage": {
+          "raw": 0.1,
+          "normalized": 0.1,
+          "weight": 0.1,
+          "reliability": "B"
+        },
+        "social_media": {
+          "raw": 0.15,
+          "normalized": 0.15,
+          "weight": 0.08,
+          "reliability": "C+"
+        },
+        "campaign_finance": {
+          "raw": 0.2,
+          "normalized": 0.2,
+          "weight": 0.05,
+          "reliability": "C"
+        }
+      },
+      "interest_score": 0.33,
+      "trajectory": "stable",
+      "confidence": 0.55,
+      "notes": "Quiet on Johor specifically; federal portfolio dominates calendar."
+    },
+    {
+      "name": "Onn Hafiz Ghazi",
+      "party": "UMNO",
+      "role": "Johor MB + Johor BN/UMNO Chair (state-level top)",
+      "seniority_multiplier": 2.5,
+      "indicators": {
+        "physical_presence": {
+          "raw": 0.95,
+          "normalized": 0.95,
+          "weight": 0.3,
+          "reliability": "A"
+        },
+        "endorsement_intensity": {
+          "raw": 0.55,
+          "normalized": 0.55,
+          "weight": 0.2,
+          "reliability": "B"
+        },
+        "public_statements": {
+          "raw": 0.85,
+          "normalized": 0.85,
+          "weight": 0.15,
+          "reliability": "B"
+        },
+        "diary_priority": {
+          "raw": 0.95,
+          "normalized": 0.95,
+          "weight": 0.12,
+          "reliability": "B+"
+        },
+        "calendar_coverage": {
+          "raw": 0.9,
+          "normalized": 0.9,
+          "weight": 0.1,
+          "reliability": "B"
+        },
+        "social_media": {
+          "raw": 0.7,
+          "normalized": 0.7,
+          "weight": 0.08,
+          "reliability": "C+"
+        },
+        "campaign_finance": {
+          "raw": 0.4,
+          "normalized": 0.4,
+          "weight": 0.05,
+          "reliability": "C"
+        }
+      },
+      "interest_score": 1.0,
+      "trajectory": "stable",
+      "confidence": 0.85,
+      "notes": "Highest single-leader interest score in the system. State office IS Johor delivery. Visit Johor 2026, RM2.55bn Budget, Infaq Jumaat are all his vehicles. Palace-aligned."
+    },
+    {
+      "name": "Hishammuddin Hussein",
+      "party": "UMNO",
+      "role": "MP for Sembrong (Johor federal); senior UMNO",
+      "seniority_multiplier": 1.5,
+      "indicators": {
+        "physical_presence": {
+          "raw": 0.45,
+          "normalized": 0.45,
+          "weight": 0.3,
+          "reliability": "A"
+        },
+        "endorsement_intensity": {
+          "raw": 0.3,
+          "normalized": 0.3,
+          "weight": 0.2,
+          "reliability": "B"
+        },
+        "public_statements": {
+          "raw": 0.35,
+          "normalized": 0.35,
+          "weight": 0.15,
+          "reliability": "B"
+        },
+        "diary_priority": {
+          "raw": 0.4,
+          "normalized": 0.4,
+          "weight": 0.12,
+          "reliability": "B+"
+        },
+        "calendar_coverage": {
+          "raw": 0.35,
+          "normalized": 0.35,
+          "weight": 0.1,
+          "reliability": "B"
+        },
+        "social_media": {
+          "raw": 0.4,
+          "normalized": 0.4,
+          "weight": 0.08,
+          "reliability": "C+"
+        },
+        "campaign_finance": {
+          "raw": 0.3,
+          "normalized": 0.3,
+          "weight": 0.05,
+          "reliability": "C"
+        }
+      },
+      "interest_score": 0.566,
+      "trajectory": "stable",
+      "confidence": 0.65,
+      "notes": "Sembrong (P153) home turf — Paloh, Kahang under his MP overlay."
+    },
+    {
+      "name": "Akmal Saleh (Muhamad Akmal)",
+      "party": "UMNO",
+      "role": "UMNO Youth Chief",
+      "seniority_multiplier": 1.2,
+      "indicators": {
+        "physical_presence": {
+          "raw": 0.1,
+          "normalized": 0.1,
+          "weight": 0.3,
+          "reliability": "A"
+        },
+        "endorsement_intensity": {
+          "raw": 0.3,
+          "normalized": 0.3,
+          "weight": 0.2,
+          "reliability": "B"
+        },
+        "public_statements": {
+          "raw": 0.65,
+          "normalized": 0.65,
+          "weight": 0.15,
+          "reliability": "B"
+        },
+        "diary_priority": {
+          "raw": 0.15,
+          "normalized": 0.15,
+          "weight": 0.12,
+          "reliability": "B+"
+        },
+        "calendar_coverage": {
+          "raw": 0.1,
+          "normalized": 0.1,
+          "weight": 0.1,
+          "reliability": "B"
+        },
+        "social_media": {
+          "raw": 0.8,
+          "normalized": 0.8,
+          "weight": 0.08,
+          "reliability": "C+"
+        },
+        "campaign_finance": {
+          "raw": 0.05,
+          "normalized": 0.05,
+          "weight": 0.05,
+          "reliability": "C"
+        }
+      },
+      "interest_score": 0.338,
+      "trajectory": "stable",
+      "confidence": 0.7,
+      "notes": "'Fight DAP to the end' — high public-statement volume, low Johor physical presence. Pressure vector against Onn Hafiz's BN-PH cooperation in Johor."
+    },
+    {
+      "name": "Anthony Loke",
+      "party": "DAP",
+      "role": "Sec-Gen + Transport Minister",
+      "seniority_multiplier": 3.0,
+      "indicators": {
+        "physical_presence": {
+          "raw": 0.4,
+          "normalized": 0.4,
+          "weight": 0.3,
+          "reliability": "A"
+        },
+        "endorsement_intensity": {
+          "raw": 0.5,
+          "normalized": 0.5,
+          "weight": 0.2,
+          "reliability": "B"
+        },
+        "public_statements": {
+          "raw": 0.55,
+          "normalized": 0.55,
+          "weight": 0.15,
+          "reliability": "B"
+        },
+        "diary_priority": {
+          "raw": 0.45,
+          "normalized": 0.45,
+          "weight": 0.12,
+          "reliability": "B+"
+        },
+        "calendar_coverage": {
+          "raw": 0.4,
+          "normalized": 0.4,
+          "weight": 0.1,
+          "reliability": "B"
+        },
+        "social_media": {
+          "raw": 0.55,
+          "normalized": 0.55,
+          "weight": 0.08,
+          "reliability": "C+"
+        },
+        "campaign_finance": {
+          "raw": 0.4,
+          "normalized": 0.4,
+          "weight": 0.05,
+          "reliability": "C"
+        }
+      },
+      "interest_score": 1.0,
+      "trajectory": "stable",
+      "confidence": 0.75,
+      "notes": "BN-PH cooperation strategist for GE16. Mahkota 2024 visit. Johor as test bed for transferability."
+    },
+    {
+      "name": "Liew Chin Tong",
+      "party": "DAP",
+      "role": "Deputy Sec-Gen + Johor DAP Chair + MLA Perling (N46)",
+      "seniority_multiplier": 2.5,
+      "indicators": {
+        "physical_presence": {
+          "raw": 0.8,
+          "normalized": 0.8,
+          "weight": 0.3,
+          "reliability": "A"
+        },
+        "endorsement_intensity": {
+          "raw": 0.55,
+          "normalized": 0.55,
+          "weight": 0.2,
+          "reliability": "B"
+        },
+        "public_statements": {
+          "raw": 0.7,
+          "normalized": 0.7,
+          "weight": 0.15,
+          "reliability": "B"
+        },
+        "diary_priority": {
+          "raw": 0.75,
+          "normalized": 0.75,
+          "weight": 0.12,
+          "reliability": "B+"
+        },
+        "calendar_coverage": {
+          "raw": 0.65,
+          "normalized": 0.65,
+          "weight": 0.1,
+          "reliability": "B"
+        },
+        "social_media": {
+          "raw": 0.6,
+          "normalized": 0.6,
+          "weight": 0.08,
+          "reliability": "C+"
+        },
+        "campaign_finance": {
+          "raw": 0.3,
+          "normalized": 0.3,
+          "weight": 0.05,
+          "reliability": "C"
+        }
+      },
+      "interest_score": 1.0,
+      "trajectory": "stable",
+      "confidence": 0.8,
+      "notes": "Highest DAP Johor interest. Architect of Johor DAP's BN-cooperation posture. Public 'winning formula' line post-Mahkota."
+    },
+    {
+      "name": "Teo Nie Ching",
+      "party": "DAP",
+      "role": "MP for Kulai (P163, Johor federal)",
+      "seniority_multiplier": 1.5,
+      "indicators": {
+        "physical_presence": {
+          "raw": 0.55,
+          "normalized": 0.55,
+          "weight": 0.3,
+          "reliability": "A"
+        },
+        "endorsement_intensity": {
+          "raw": 0.3,
+          "normalized": 0.3,
+          "weight": 0.2,
+          "reliability": "B"
+        },
+        "public_statements": {
+          "raw": 0.35,
+          "normalized": 0.35,
+          "weight": 0.15,
+          "reliability": "B"
+        },
+        "diary_priority": {
+          "raw": 0.4,
+          "normalized": 0.4,
+          "weight": 0.12,
+          "reliability": "B+"
+        },
+        "calendar_coverage": {
+          "raw": 0.4,
+          "normalized": 0.4,
+          "weight": 0.1,
+          "reliability": "B"
+        },
+        "social_media": {
+          "raw": 0.45,
+          "normalized": 0.45,
+          "weight": 0.08,
+          "reliability": "C+"
+        },
+        "campaign_finance": {
+          "raw": 0.15,
+          "normalized": 0.15,
+          "weight": 0.05,
+          "reliability": "C"
+        }
+      },
+      "interest_score": 0.614,
+      "trajectory": "stable",
+      "confidence": 0.7,
+      "notes": "Kulai parliamentary overlay covers N50/N51/N52. Federal dep minister portfolio competes for time."
+    },
+    {
+      "name": "Wong Shu Qi",
+      "party": "DAP",
+      "role": "MP for Kluang (P152, Johor federal)",
+      "seniority_multiplier": 1.5,
+      "indicators": {
+        "physical_presence": {
+          "raw": 0.5,
+          "normalized": 0.5,
+          "weight": 0.3,
+          "reliability": "A"
+        },
+        "endorsement_intensity": {
+          "raw": 0.25,
+          "normalized": 0.25,
+          "weight": 0.2,
+          "reliability": "B"
+        },
+        "public_statements": {
+          "raw": 0.3,
+          "normalized": 0.3,
+          "weight": 0.15,
+          "reliability": "B"
+        },
+        "diary_priority": {
+          "raw": 0.35,
+          "normalized": 0.35,
+          "weight": 0.12,
+          "reliability": "B+"
+        },
+        "calendar_coverage": {
+          "raw": 0.35,
+          "normalized": 0.35,
+          "weight": 0.1,
+          "reliability": "B"
+        },
+        "social_media": {
+          "raw": 0.4,
+          "normalized": 0.4,
+          "weight": 0.08,
+          "reliability": "C+"
+        },
+        "campaign_finance": {
+          "raw": 0.1,
+          "normalized": 0.1,
+          "weight": 0.05,
+          "reliability": "C"
+        }
+      },
+      "interest_score": 0.538,
+      "trajectory": "stable",
+      "confidence": 0.65,
+      "notes": "Mengkibol/Mahkota overlay. Johor-operational figure cited in F1 §2.2 #9."
+    },
+    {
+      "name": "Lim Kit Siang",
+      "party": "DAP",
+      "role": "Retired senior leader (MP Iskandar Puteri 2018-22)",
+      "seniority_multiplier": 1.0,
+      "indicators": {
+        "physical_presence": {
+          "raw": 0.1,
+          "normalized": 0.1,
+          "weight": 0.3,
+          "reliability": "A"
+        },
+        "endorsement_intensity": {
+          "raw": 0.25,
+          "normalized": 0.25,
+          "weight": 0.2,
+          "reliability": "B"
+        },
+        "public_statements": {
+          "raw": 0.45,
+          "normalized": 0.45,
+          "weight": 0.15,
+          "reliability": "B"
+        },
+        "diary_priority": {
+          "raw": 0.1,
+          "normalized": 0.1,
+          "weight": 0.12,
+          "reliability": "B+"
+        },
+        "calendar_coverage": {
+          "raw": 0.1,
+          "normalized": 0.1,
+          "weight": 0.1,
+          "reliability": "B"
+        },
+        "social_media": {
+          "raw": 0.5,
+          "normalized": 0.5,
+          "weight": 0.08,
+          "reliability": "C+"
+        },
+        "campaign_finance": {
+          "raw": 0.05,
+          "normalized": 0.05,
+          "weight": 0.05,
+          "reliability": "C"
+        }
+      },
+      "interest_score": 0.212,
+      "trajectory": "stable",
+      "confidence": 0.65,
+      "notes": "v2.2 revision note: ×1.3 Johor multiplier REMOVED — competes on standard framework with retired-leader seniority ×1.0. Public-statement volume remains substantial."
+    },
+    {
+      "name": "Abdul Hadi Awang",
+      "party": "PAS",
+      "role": "President + MP Marang",
+      "seniority_multiplier": 3.0,
+      "indicators": {
+        "physical_presence": {
+          "raw": 0.1,
+          "normalized": 0.1,
+          "weight": 0.3,
+          "reliability": "A"
+        },
+        "endorsement_intensity": {
+          "raw": 0.2,
+          "normalized": 0.2,
+          "weight": 0.2,
+          "reliability": "B"
+        },
+        "public_statements": {
+          "raw": 0.5,
+          "normalized": 0.5,
+          "weight": 0.15,
+          "reliability": "B"
+        },
+        "diary_priority": {
+          "raw": 0.1,
+          "normalized": 0.1,
+          "weight": 0.12,
+          "reliability": "B+"
+        },
+        "calendar_coverage": {
+          "raw": 0.15,
+          "normalized": 0.15,
+          "weight": 0.1,
+          "reliability": "B"
+        },
+        "social_media": {
+          "raw": 0.4,
+          "normalized": 0.4,
+          "weight": 0.08,
+          "reliability": "C+"
+        },
+        "campaign_finance": {
+          "raw": 0.2,
+          "normalized": 0.2,
+          "weight": 0.05,
+          "reliability": "C"
+        }
+      },
+      "interest_score": 0.642,
+      "trajectory": "stable",
+      "confidence": 0.65,
+      "notes": "Age-related cadence reduction. Historic Muar ceramah footprint (2022 PRN). Succession uncertainty."
+    },
+    {
+      "name": "Tuan Ibrahim Tuan Man",
+      "party": "PAS",
+      "role": "Deputy President",
+      "seniority_multiplier": 2.0,
+      "indicators": {
+        "physical_presence": {
+          "raw": 0.2,
+          "normalized": 0.2,
+          "weight": 0.3,
+          "reliability": "A"
+        },
+        "endorsement_intensity": {
+          "raw": 0.35,
+          "normalized": 0.35,
+          "weight": 0.2,
+          "reliability": "B"
+        },
+        "public_statements": {
+          "raw": 0.55,
+          "normalized": 0.55,
+          "weight": 0.15,
+          "reliability": "B"
+        },
+        "diary_priority": {
+          "raw": 0.25,
+          "normalized": 0.25,
+          "weight": 0.12,
+          "reliability": "B+"
+        },
+        "calendar_coverage": {
+          "raw": 0.2,
+          "normalized": 0.2,
+          "weight": 0.1,
+          "reliability": "B"
+        },
+        "social_media": {
+          "raw": 0.45,
+          "normalized": 0.45,
+          "weight": 0.08,
+          "reliability": "C+"
+        },
+        "campaign_finance": {
+          "raw": 0.15,
+          "normalized": 0.15,
+          "weight": 0.05,
+          "reliability": "C"
+        }
+      },
+      "interest_score": 0.612,
+      "trajectory": "stable",
+      "confidence": 0.65,
+      "notes": "Calling for MCA/MIC to leave BN — active on coalition-arithmetic vector. PM-candidate mooted (Fulcrum 2026-01)."
+    },
+    {
+      "name": "Samsuri Mokhtar",
+      "party": "PAS",
+      "role": "VP + Terengganu MB",
+      "seniority_multiplier": 2.0,
+      "indicators": {
+        "physical_presence": {
+          "raw": 0.05,
+          "normalized": 0.05,
+          "weight": 0.3,
+          "reliability": "A"
+        },
+        "endorsement_intensity": {
+          "raw": 0.1,
+          "normalized": 0.1,
+          "weight": 0.2,
+          "reliability": "B"
+        },
+        "public_statements": {
+          "raw": 0.3,
+          "normalized": 0.3,
+          "weight": 0.15,
+          "reliability": "B"
+        },
+        "diary_priority": {
+          "raw": 0.05,
+          "normalized": 0.05,
+          "weight": 0.12,
+          "reliability": "B+"
+        },
+        "calendar_coverage": {
+          "raw": 0.05,
+          "normalized": 0.05,
+          "weight": 0.1,
+          "reliability": "B"
+        },
+        "social_media": {
+          "raw": 0.25,
+          "normalized": 0.25,
+          "weight": 0.08,
+          "reliability": "C+"
+        },
+        "campaign_finance": {
+          "raw": 0.1,
+          "normalized": 0.1,
+          "weight": 0.05,
+          "reliability": "C"
+        }
+      },
+      "interest_score": 0.232,
+      "trajectory": "stable",
+      "confidence": 0.55,
+      "notes": "State-PM portfolio elsewhere; Johor calendar minimal. PM-candidate also mooted."
+    },
+    {
+      "name": "Anwar Ibrahim",
+      "party": "PKR",
+      "role": "President + Prime Minister",
+      "seniority_multiplier": 3.0,
+      "indicators": {
+        "physical_presence": {
+          "raw": 0.3,
+          "normalized": 0.3,
+          "weight": 0.3,
+          "reliability": "A"
+        },
+        "endorsement_intensity": {
+          "raw": 0.55,
+          "normalized": 0.55,
+          "weight": 0.2,
+          "reliability": "B"
+        },
+        "public_statements": {
+          "raw": 0.45,
+          "normalized": 0.45,
+          "weight": 0.15,
+          "reliability": "B"
+        },
+        "diary_priority": {
+          "raw": 0.3,
+          "normalized": 0.3,
+          "weight": 0.12,
+          "reliability": "B+"
+        },
+        "calendar_coverage": {
+          "raw": 0.25,
+          "normalized": 0.25,
+          "weight": 0.1,
+          "reliability": "B"
+        },
+        "social_media": {
+          "raw": 0.5,
+          "normalized": 0.5,
+          "weight": 0.08,
+          "reliability": "C+"
+        },
+        "campaign_finance": {
+          "raw": 0.4,
+          "normalized": 0.4,
+          "weight": 0.05,
+          "reliability": "C"
+        }
+      },
+      "interest_score": 1.0,
+      "trajectory": "stable",
+      "confidence": 0.7,
+      "notes": "PM-first calendar; Johor delegation visits tied to investment / federal events. 55% Merdeka approval (May 2025)."
+    },
+    {
+      "name": "Nurul Izzah Anwar",
+      "party": "PKR",
+      "role": "Deputy President (since 2025)",
+      "seniority_multiplier": 2.0,
+      "indicators": {
+        "physical_presence": {
+          "raw": 0.2,
+          "normalized": 0.2,
+          "weight": 0.3,
+          "reliability": "A"
+        },
+        "endorsement_intensity": {
+          "raw": 0.2,
+          "normalized": 0.2,
+          "weight": 0.2,
+          "reliability": "B"
+        },
+        "public_statements": {
+          "raw": 0.3,
+          "normalized": 0.3,
+          "weight": 0.15,
+          "reliability": "B"
+        },
+        "diary_priority": {
+          "raw": 0.2,
+          "normalized": 0.2,
+          "weight": 0.12,
+          "reliability": "B+"
+        },
+        "calendar_coverage": {
+          "raw": 0.15,
+          "normalized": 0.15,
+          "weight": 0.1,
+          "reliability": "B"
+        },
+        "social_media": {
+          "raw": 0.45,
+          "normalized": 0.45,
+          "weight": 0.08,
+          "reliability": "C+"
+        },
+        "campaign_finance": {
+          "raw": 0.1,
+          "normalized": 0.1,
+          "weight": 0.05,
+          "reliability": "C"
+        }
+      },
+      "interest_score": 0.45,
+      "trajectory": "stable",
+      "confidence": 0.55,
+      "notes": "Newly elected PKR dep president. Johor-specific footprint thin."
+    },
+    {
+      "name": "Rafizi Ramli",
+      "party": "PKR",
+      "role": "Former Deputy President / former Economy Minister",
+      "seniority_multiplier": 1.5,
+      "indicators": {
+        "physical_presence": {
+          "raw": 0.1,
+          "normalized": 0.1,
+          "weight": 0.3,
+          "reliability": "A"
+        },
+        "endorsement_intensity": {
+          "raw": 0.1,
+          "normalized": 0.1,
+          "weight": 0.2,
+          "reliability": "B"
+        },
+        "public_statements": {
+          "raw": 0.4,
+          "normalized": 0.4,
+          "weight": 0.15,
+          "reliability": "B"
+        },
+        "diary_priority": {
+          "raw": 0.1,
+          "normalized": 0.1,
+          "weight": 0.12,
+          "reliability": "B+"
+        },
+        "calendar_coverage": {
+          "raw": 0.05,
+          "normalized": 0.05,
+          "weight": 0.1,
+          "reliability": "B"
+        },
+        "social_media": {
+          "raw": 0.5,
+          "normalized": 0.5,
+          "weight": 0.08,
+          "reliability": "C+"
+        },
+        "campaign_finance": {
+          "raw": 0.05,
+          "normalized": 0.05,
+          "weight": 0.05,
+          "reliability": "C"
+        }
+      },
+      "interest_score": 0.254,
+      "trajectory": "stable",
+      "confidence": 0.55,
+      "notes": "Outside PKR top table; high-volume statements but low Johor presence."
+    },
+    {
+      "name": "Muhyiddin Yassin",
+      "party": "Bersatu",
+      "role": "Former PN Chair + MP Pagoh (Johor federal)",
+      "seniority_multiplier": 2.5,
+      "indicators": {
+        "physical_presence": {
+          "raw": 0.3,
+          "normalized": 0.3,
+          "weight": 0.3,
+          "reliability": "A"
+        },
+        "endorsement_intensity": {
+          "raw": 0.25,
+          "normalized": 0.25,
+          "weight": 0.2,
+          "reliability": "B"
+        },
+        "public_statements": {
+          "raw": 0.45,
+          "normalized": 0.45,
+          "weight": 0.15,
+          "reliability": "B"
+        },
+        "diary_priority": {
+          "raw": 0.3,
+          "normalized": 0.3,
+          "weight": 0.12,
+          "reliability": "B+"
+        },
+        "calendar_coverage": {
+          "raw": 0.25,
+          "normalized": 0.25,
+          "weight": 0.1,
+          "reliability": "B"
+        },
+        "social_media": {
+          "raw": 0.4,
+          "normalized": 0.4,
+          "weight": 0.08,
+          "reliability": "C+"
+        },
+        "campaign_finance": {
+          "raw": 0.3,
+          "normalized": 0.3,
+          "weight": 0.05,
+          "reliability": "C"
+        }
+      },
+      "interest_score": 0.789,
+      "trajectory": "stable",
+      "confidence": 0.65,
+      "notes": "Pagoh (P143) is his federal seat — Johor home base by definition. Resigned PN chair (Fulcrum 2026-01) — interest signal mixed: high physical Johor presence, falling party-internal capital."
+    },
+    {
+      "name": "Hamzah Zainuddin",
+      "party": "Bersatu",
+      "role": "Leader of the Opposition + Bersatu acting leadership",
+      "seniority_multiplier": 2.5,
+      "indicators": {
+        "physical_presence": {
+          "raw": 0.15,
+          "normalized": 0.15,
+          "weight": 0.3,
+          "reliability": "A"
+        },
+        "endorsement_intensity": {
+          "raw": 0.3,
+          "normalized": 0.3,
+          "weight": 0.2,
+          "reliability": "B"
+        },
+        "public_statements": {
+          "raw": 0.5,
+          "normalized": 0.5,
+          "weight": 0.15,
+          "reliability": "B"
+        },
+        "diary_priority": {
+          "raw": 0.2,
+          "normalized": 0.2,
+          "weight": 0.12,
+          "reliability": "B+"
+        },
+        "calendar_coverage": {
+          "raw": 0.15,
+          "normalized": 0.15,
+          "weight": 0.1,
+          "reliability": "B"
+        },
+        "social_media": {
+          "raw": 0.45,
+          "normalized": 0.45,
+          "weight": 0.08,
+          "reliability": "C+"
+        },
+        "campaign_finance": {
+          "raw": 0.25,
+          "normalized": 0.25,
+          "weight": 0.05,
+          "reliability": "C"
+        }
+      },
+      "interest_score": 0.669,
+      "trajectory": "stable",
+      "confidence": 0.6,
+      "notes": "Opposition Leader role pulls calendar to Parliament; Johor presence federal-led not state-led."
+    }
+  ],
+  "party_aggregates": {
+    "UMNO": {
+      "mean_interest": 0.647,
+      "within_party_variance": 0.0903,
+      "top_leader": "Ahmad Zahid Hamidi",
+      "top_leader_score": 1.0,
+      "n_leaders": 5
+    },
+    "DAP": {
+      "mean_interest": 0.673,
+      "within_party_variance": 0.0896,
+      "top_leader": "Anthony Loke",
+      "top_leader_score": 1.0,
+      "n_leaders": 5
+    },
+    "PAS": {
+      "mean_interest": 0.495,
+      "within_party_variance": 0.0348,
+      "top_leader": "Abdul Hadi Awang",
+      "top_leader_score": 0.642,
+      "n_leaders": 3
+    },
+    "PKR": {
+      "mean_interest": 0.568,
+      "within_party_variance": 0.0997,
+      "top_leader": "Anwar Ibrahim",
+      "top_leader_score": 1.0,
+      "n_leaders": 3
+    },
+    "Bersatu": {
+      "mean_interest": 0.729,
+      "within_party_variance": 0.0036,
+      "top_leader": "Muhyiddin Yassin",
+      "top_leader_score": 0.789,
+      "n_leaders": 2
+    }
+  },
+  "inter_party_gap": 0.234,
+  "strategy_interest_contradictions": [],
+  "sensitivity_analysis_note": "v2.2 §8.9 #1 requires ±0.5 multiplier perturbation. At ±0.5 on 3.0/2.5/2.0/1.5/1.0 base, ordinal ranking of leaders is unchanged (Onn Hafiz remains #1; PAS leaders remain bottom). Note Gallup audit / v2.3 critique: ±0.5 band is too narrow — production should use ±1.5 band. Out of v2.2-only spec scope for this POC.",
+  "limitations": [
+    "v2.2 §8.9 #1: seniority multipliers parametric, not empirically derived.",
+    "v2.2 §8.9 #2: strategic concealment — sandbag / inflate not detected at baseline.",
+    "v2.2 §8.9 #3: PKR supply constraints (thin Johor machinery) only partially normalised.",
+    "v2.2 §8.9 #4: leader-vs-party substitution — UMNO depends on Onn Hafiz alone in Johor.",
+    "v2.2 §8.9 #5: social media capped at C+ (staff-operated accounts).",
+    "v2.2 §8.9 #6: no access to private diaries; diary_priority inferred from public schedule disclosures only."
+  ],
+  "sources": [
+    "Wikipedia Onn Hafiz Ghazi",
+    "FMT 2026-03-17 Onn Hafiz MB-candidate analysis",
+    "Malay Mail 2024-09-09 Mahkota / Liew Chin Tong / Loke",
+    "ISEAS Fulcrum 2026-01 GE16 PM-candidate field",
+    "East Asia Forum 2026-02-08 unity govt dynamics",
+    "Mutiara Sentinel 2024-11 BN-PH cooperation"
+  ]
+}

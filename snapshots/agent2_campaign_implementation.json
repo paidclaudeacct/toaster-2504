@@ -1,0 +1,1675 @@
+{
+  "as_of": "2026-04-25T08:42:41.321093+00:00Z",
+  "agent": "CampaignImplementationAgent",
+  "spec": "v2.2 §4",
+  "monitoring_phase": "Baseline (T-365+) — pre-campaign event volumes are uniformly low",
+  "events_window_days": 30,
+  "events_by_dun": [
+    {
+      "dun_code": "N01",
+      "dun_name": "Buloh Kasap",
+      "region": "Northern Felda",
+      "majority": "Malay",
+      "malay_bin": "bin4",
+      "events_window_days": 30,
+      "events_by_type": {
+        "walkabout": 0,
+        "ceramah": 0,
+        "launch": 0,
+        "door_to_door": 0
+      },
+      "events_by_coalition": {
+        "BN": 0,
+        "PH": 0,
+        "PN": 0,
+        "MUDA": 0,
+        "IND": 0
+      },
+      "leader_visits": [],
+      "dap_fb_engagement_proxy": "low",
+      "pas_mosque_surau_penetration_estimate": "low_or_unmeasured",
+      "ustaz_endorsement_count": 0,
+      "reverse_causal_flag": false,
+      "reverse_causal_note": "n/a at baseline phase",
+      "confidence": 0.2,
+      "reliability_tier": "B (campaign activity per F1 §3.2)"
+    },
+    {
+      "dun_code": "N02",
+      "dun_name": "Jementah",
+      "region": "Northern Felda",
+      "majority": "Mixed",
+      "malay_bin": "bin1",
+      "events_window_days": 30,
+      "events_by_type": {
+        "walkabout": 0,
+        "ceramah": 0,
+        "launch": 0,
+        "door_to_door": 0
+      },
+      "events_by_coalition": {
+        "BN": 0,
+        "PH": 0,
+        "PN": 0,
+        "MUDA": 0,
+        "IND": 0
+      },
+      "leader_visits": [],
+      "dap_fb_engagement_proxy": "low",
+      "pas_mosque_surau_penetration_estimate": "low_or_unmeasured",
+      "ustaz_endorsement_count": 0,
+      "reverse_causal_flag": false,
+      "reverse_causal_note": "n/a at baseline phase",
+      "confidence": 0.2,
+      "reliability_tier": "B (campaign activity per F1 §3.2)"
+    },
+    {
+      "dun_code": "N03",
+      "dun_name": "Pemanis",
+      "region": "Northern Felda",
+      "majority": "Malay",
+      "malay_bin": "bin4",
+      "events_window_days": 30,
+      "events_by_type": {
+        "walkabout": 0,
+        "ceramah": 0,
+        "launch": 0,
+        "door_to_door": 0
+      },
+      "events_by_coalition": {
+        "BN": 0,
+        "PH": 0,
+        "PN": 0,
+        "MUDA": 0,
+        "IND": 0
+      },
+      "leader_visits": [],
+      "dap_fb_engagement_proxy": "low",
+      "pas_mosque_surau_penetration_estimate": "low_or_unmeasured",
+      "ustaz_endorsement_count": 0,
+      "reverse_causal_flag": false,
+      "reverse_causal_note": "n/a at baseline phase",
+      "confidence": 0.2,
+      "reliability_tier": "B (campaign activity per F1 §3.2)"
+    },
+    {
+      "dun_code": "N04",
+      "dun_name": "Kemelah",
+      "region": "Northern Felda",
+      "majority": "Mixed",
+      "malay_bin": "bin2",
+      "events_window_days": 30,
+      "events_by_type": {
+        "walkabout": 0,
+        "ceramah": 0,
+        "launch": 0,
+        "door_to_door": 0
+      },
+      "events_by_coalition": {
+        "BN": 0,
+        "PH": 0,
+        "PN": 0,
+        "MUDA": 0,
+        "IND": 0
+      },
+      "leader_visits": [],
+      "dap_fb_engagement_proxy": "low",
+      "pas_mosque_surau_penetration_estimate": "low_or_unmeasured",
+      "ustaz_endorsement_count": 0,
+      "reverse_causal_flag": false,
+      "reverse_causal_note": "n/a at baseline phase",
+      "confidence": 0.2,
+      "reliability_tier": "B (campaign activity per F1 §3.2)"
+    },
+    {
+      "dun_code": "N05",
+      "dun_name": "Tenang",
+      "region": "Northern Felda",
+      "majority": "Malay",
+      "malay_bin": "bin4",
+      "events_window_days": 30,
+      "events_by_type": {
+        "walkabout": 0,
+        "ceramah": 0,
+        "launch": 0,
+        "door_to_door": 0
+      },
+      "events_by_coalition": {
+        "BN": 0,
+        "PH": 0,
+        "PN": 0,
+        "MUDA": 0,
+        "IND": 0
+      },
+      "leader_visits": [],
+      "dap_fb_engagement_proxy": "low",
+      "pas_mosque_surau_penetration_estimate": "low_or_unmeasured",
+      "ustaz_endorsement_count": 0,
+      "reverse_causal_flag": false,
+      "reverse_causal_note": "n/a at baseline phase",
+      "confidence": 0.2,
+      "reliability_tier": "B (campaign activity per F1 §3.2)"
+    },
+    {
+      "dun_code": "N06",
+      "dun_name": "Bekok",
+      "region": "Northern Felda",
+      "majority": "Chinese",
+      "malay_bin": "bin1",
+      "events_window_days": 30,
+      "events_by_type": {
+        "walkabout": 0,
+        "ceramah": 0,
+        "launch": 0,
+        "door_to_door": 0
+      },
+      "events_by_coalition": {
+        "BN": 0,
+        "PH": 0,
+        "PN": 0,
+        "MUDA": 0,
+        "IND": 0
+      },
+      "leader_visits": [],
+      "dap_fb_engagement_proxy": "moderate",
+      "pas_mosque_surau_penetration_estimate": "low_or_unmeasured",
+      "ustaz_endorsement_count": 0,
+      "reverse_causal_flag": false,
+      "reverse_causal_note": "n/a at baseline phase",
+      "confidence": 0.2,
+      "reliability_tier": "B (campaign activity per F1 §3.2)"
+    },
+    {
+      "dun_code": "N07",
+      "dun_name": "Bukit Kepong",
+      "region": "Northern Felda",
+      "majority": "Malay",
+      "malay_bin": "bin5",
+      "events_window_days": 30,
+      "events_by_type": {
+        "walkabout": 1,
+        "ceramah": 1,
+        "launch": 0,
+        "door_to_door": 0
+      },
+      "events_by_coalition": {
+        "PN": 2,
+        "BN": 0,
+        "PH": 0,
+        "MUDA": 0,
+        "IND": 0
+      },
+      "leader_visits": [
+        "Sahruddin Jamal (own)"
+      ],
+      "dap_fb_engagement_proxy": "low",
+      "pas_mosque_surau_penetration_estimate": "high",
+      "ustaz_endorsement_count": 0,
+      "reverse_causal_flag": false,
+      "reverse_causal_note": "n/a at baseline phase",
+      "confidence": 0.4,
+      "reliability_tier": "B (campaign activity per F1 §3.2)"
+    },
+    {
+      "dun_code": "N08",
+      "dun_name": "Bukit Pasir",
+      "region": "Muar-Batu Pahat",
+      "majority": "Malay",
+      "malay_bin": "bin5",
+      "events_window_days": 30,
+      "events_by_type": {
+        "walkabout": 0,
+        "ceramah": 1,
+        "launch": 0,
+        "door_to_door": 0
+      },
+      "events_by_coalition": {
+        "BN": 1,
+        "PH": 0,
+        "PN": 0,
+        "MUDA": 0,
+        "IND": 0
+      },
+      "leader_visits": [
+        "Muhyiddin Yassin (federal)"
+      ],
+      "dap_fb_engagement_proxy": "low",
+      "pas_mosque_surau_penetration_estimate": "high",
+      "ustaz_endorsement_count": 0,
+      "reverse_causal_flag": false,
+      "reverse_causal_note": "n/a at baseline phase",
+      "confidence": 0.4,
+      "reliability_tier": "B (campaign activity per F1 §3.2)"
+    },
+    {
+      "dun_code": "N09",
+      "dun_name": "Gambir",
+      "region": "Muar-Batu Pahat",
+      "majority": "Malay",
+      "malay_bin": "bin4",
+      "events_window_days": 30,
+      "events_by_type": {
+        "walkabout": 0,
+        "ceramah": 0,
+        "launch": 0,
+        "door_to_door": 0
+      },
+      "events_by_coalition": {
+        "BN": 0,
+        "PH": 0,
+        "PN": 0,
+        "MUDA": 0,
+        "IND": 0
+      },
+      "leader_visits": [],
+      "dap_fb_engagement_proxy": "low",
+      "pas_mosque_surau_penetration_estimate": "low_or_unmeasured",
+      "ustaz_endorsement_count": 0,
+      "reverse_causal_flag": false,
+      "reverse_causal_note": "n/a at baseline phase",
+      "confidence": 0.2,
+      "reliability_tier": "B (campaign activity per F1 §3.2)"
+    },
+    {
+      "dun_code": "N10",
+      "dun_name": "Tangkak",
+      "region": "Muar-Batu Pahat",
+      "majority": "Chinese",
+      "malay_bin": "bin1",
+      "events_window_days": 30,
+      "events_by_type": {
+        "walkabout": 0,
+        "ceramah": 0,
+        "launch": 0,
+        "door_to_door": 0
+      },
+      "events_by_coalition": {
+        "PH": 0,
+        "BN": 0,
+        "PN": 0,
+        "MUDA": 0,
+        "IND": 0
+      },
+      "leader_visits": [],
+      "dap_fb_engagement_proxy": "moderate",
+      "pas_mosque_surau_penetration_estimate": "low_or_unmeasured",
+      "ustaz_endorsement_count": 0,
+      "reverse_causal_flag": false,
+      "reverse_causal_note": "n/a at baseline phase",
+      "confidence": 0.2,
+      "reliability_tier": "B (campaign activity per F1 §3.2)"
+    },
+    {
+      "dun_code": "N11",
+      "dun_name": "Serom",
+      "region": "Muar-Batu Pahat",
+      "majority": "Malay",
+      "malay_bin": "bin5",
+      "events_window_days": 30,
+      "events_by_type": {
+        "walkabout": 0,
+        "ceramah": 0,
+        "launch": 0,
+        "door_to_door": 0
+      },
+      "events_by_coalition": {
+        "BN": 0,
+        "PH": 0,
+        "PN": 0,
+        "MUDA": 0,
+        "IND": 0
+      },
+      "leader_visits": [],
+      "dap_fb_engagement_proxy": "low",
+      "pas_mosque_surau_penetration_estimate": "low_or_unmeasured",
+      "ustaz_endorsement_count": 0,
+      "reverse_causal_flag": false,
+      "reverse_causal_note": "n/a at baseline phase",
+      "confidence": 0.2,
+      "reliability_tier": "B (campaign activity per F1 §3.2)"
+    },
+    {
+      "dun_code": "N12",
+      "dun_name": "Bentayan",
+      "region": "Muar-Batu Pahat",
+      "majority": "Chinese",
+      "malay_bin": "bin1",
+      "events_window_days": 30,
+      "events_by_type": {
+        "walkabout": 0,
+        "ceramah": 0,
+        "launch": 0,
+        "door_to_door": 0
+      },
+      "events_by_coalition": {
+        "PH": 0,
+        "BN": 0,
+        "PN": 0,
+        "MUDA": 0,
+        "IND": 0
+      },
+      "leader_visits": [],
+      "dap_fb_engagement_proxy": "moderate",
+      "pas_mosque_surau_penetration_estimate": "low_or_unmeasured",
+      "ustaz_endorsement_count": 0,
+      "reverse_causal_flag": false,
+      "reverse_causal_note": "n/a at baseline phase",
+      "confidence": 0.2,
+      "reliability_tier": "B (campaign activity per F1 §3.2)"
+    },
+    {
+      "dun_code": "N13",
+      "dun_name": "Simpang Jeram",
+      "region": "Muar-Batu Pahat",
+      "majority": "Malay",
+      "malay_bin": "bin4",
+      "events_window_days": 30,
+      "events_by_type": {
+        "walkabout": 0,
+        "ceramah": 0,
+        "launch": 0,
+        "door_to_door": 0
+      },
+      "events_by_coalition": {
+        "PH": 0,
+        "BN": 0,
+        "PN": 0,
+        "MUDA": 0,
+        "IND": 0
+      },
+      "leader_visits": [],
+      "dap_fb_engagement_proxy": "low",
+      "pas_mosque_surau_penetration_estimate": "low_or_unmeasured",
+      "ustaz_endorsement_count": 0,
+      "reverse_causal_flag": false,
+      "reverse_causal_note": "n/a at baseline phase",
+      "confidence": 0.2,
+      "reliability_tier": "B (campaign activity per F1 §3.2)"
+    },
+    {
+      "dun_code": "N14",
+      "dun_name": "Bukit Naning",
+      "region": "Muar-Batu Pahat",
+      "majority": "Malay",
+      "malay_bin": "bin4",
+      "events_window_days": 30,
+      "events_by_type": {
+        "walkabout": 0,
+        "ceramah": 0,
+        "launch": 0,
+        "door_to_door": 0
+      },
+      "events_by_coalition": {
+        "BN": 0,
+        "PH": 0,
+        "PN": 0,
+        "MUDA": 0,
+        "IND": 0
+      },
+      "leader_visits": [],
+      "dap_fb_engagement_proxy": "low",
+      "pas_mosque_surau_penetration_estimate": "low_or_unmeasured",
+      "ustaz_endorsement_count": 0,
+      "reverse_causal_flag": false,
+      "reverse_causal_note": "n/a at baseline phase",
+      "confidence": 0.2,
+      "reliability_tier": "B (campaign activity per F1 §3.2)"
+    },
+    {
+      "dun_code": "N15",
+      "dun_name": "Maharani",
+      "region": "Muar-Batu Pahat",
+      "majority": "Malay",
+      "malay_bin": "bin4",
+      "events_window_days": 30,
+      "events_by_type": {
+        "walkabout": 0,
+        "ceramah": 1,
+        "launch": 0,
+        "door_to_door": 0
+      },
+      "events_by_coalition": {
+        "PN": 1,
+        "BN": 0,
+        "PH": 0,
+        "MUDA": 0,
+        "IND": 0
+      },
+      "leader_visits": [
+        "Hadi Awang (historic; PAS Bakri ops room)"
+      ],
+      "dap_fb_engagement_proxy": "low",
+      "pas_mosque_surau_penetration_estimate": "high",
+      "ustaz_endorsement_count": 0,
+      "reverse_causal_flag": false,
+      "reverse_causal_note": "n/a at baseline phase",
+      "confidence": 0.4,
+      "reliability_tier": "B (campaign activity per F1 §3.2)"
+    },
+    {
+      "dun_code": "N16",
+      "dun_name": "Sungai Balang",
+      "region": "Muar-Batu Pahat",
+      "majority": "Malay",
+      "malay_bin": "bin5",
+      "events_window_days": 30,
+      "events_by_type": {
+        "walkabout": 0,
+        "ceramah": 0,
+        "launch": 0,
+        "door_to_door": 0
+      },
+      "events_by_coalition": {
+        "BN": 0,
+        "PH": 0,
+        "PN": 0,
+        "MUDA": 0,
+        "IND": 0
+      },
+      "leader_visits": [],
+      "dap_fb_engagement_proxy": "low",
+      "pas_mosque_surau_penetration_estimate": "low_or_unmeasured",
+      "ustaz_endorsement_count": 0,
+      "reverse_causal_flag": false,
+      "reverse_causal_note": "n/a at baseline phase",
+      "confidence": 0.2,
+      "reliability_tier": "B (campaign activity per F1 §3.2)"
+    },
+    {
+      "dun_code": "N17",
+      "dun_name": "Semerah",
+      "region": "Muar-Batu Pahat",
+      "majority": "Malay",
+      "malay_bin": "bin5",
+      "events_window_days": 30,
+      "events_by_type": {
+        "walkabout": 0,
+        "ceramah": 0,
+        "launch": 0,
+        "door_to_door": 0
+      },
+      "events_by_coalition": {
+        "BN": 0,
+        "PH": 0,
+        "PN": 0,
+        "MUDA": 0,
+        "IND": 0
+      },
+      "leader_visits": [],
+      "dap_fb_engagement_proxy": "low",
+      "pas_mosque_surau_penetration_estimate": "low_or_unmeasured",
+      "ustaz_endorsement_count": 0,
+      "reverse_causal_flag": false,
+      "reverse_causal_note": "n/a at baseline phase",
+      "confidence": 0.2,
+      "reliability_tier": "B (campaign activity per F1 §3.2)"
+    },
+    {
+      "dun_code": "N18",
+      "dun_name": "Sri Medan",
+      "region": "Muar-Batu Pahat",
+      "majority": "Malay",
+      "malay_bin": "bin5",
+      "events_window_days": 30,
+      "events_by_type": {
+        "walkabout": 0,
+        "ceramah": 0,
+        "launch": 0,
+        "door_to_door": 0
+      },
+      "events_by_coalition": {
+        "BN": 0,
+        "PH": 0,
+        "PN": 0,
+        "MUDA": 0,
+        "IND": 0
+      },
+      "leader_visits": [],
+      "dap_fb_engagement_proxy": "low",
+      "pas_mosque_surau_penetration_estimate": "low_or_unmeasured",
+      "ustaz_endorsement_count": 0,
+      "reverse_causal_flag": false,
+      "reverse_causal_note": "n/a at baseline phase",
+      "confidence": 0.2,
+      "reliability_tier": "B (campaign activity per F1 §3.2)"
+    },
+    {
+      "dun_code": "N19",
+      "dun_name": "Yong Peng",
+      "region": "Muar-Batu Pahat",
+      "majority": "Chinese",
+      "malay_bin": "bin1",
+      "events_window_days": 30,
+      "events_by_type": {
+        "walkabout": 0,
+        "ceramah": 0,
+        "launch": 0,
+        "door_to_door": 0
+      },
+      "events_by_coalition": {
+        "BN": 0,
+        "PH": 0,
+        "PN": 0,
+        "MUDA": 0,
+        "IND": 0
+      },
+      "leader_visits": [],
+      "dap_fb_engagement_proxy": "moderate",
+      "pas_mosque_surau_penetration_estimate": "low_or_unmeasured",
+      "ustaz_endorsement_count": 0,
+      "reverse_causal_flag": false,
+      "reverse_causal_note": "n/a at baseline phase",
+      "confidence": 0.2,
+      "reliability_tier": "B (campaign activity per F1 §3.2)"
+    },
+    {
+      "dun_code": "N20",
+      "dun_name": "Semarang",
+      "region": "Muar-Batu Pahat",
+      "majority": "Malay",
+      "malay_bin": "bin4",
+      "events_window_days": 30,
+      "events_by_type": {
+        "walkabout": 0,
+        "ceramah": 0,
+        "launch": 0,
+        "door_to_door": 0
+      },
+      "events_by_coalition": {
+        "BN": 0,
+        "PH": 0,
+        "PN": 0,
+        "MUDA": 0,
+        "IND": 0
+      },
+      "leader_visits": [],
+      "dap_fb_engagement_proxy": "low",
+      "pas_mosque_surau_penetration_estimate": "low_or_unmeasured",
+      "ustaz_endorsement_count": 0,
+      "reverse_causal_flag": false,
+      "reverse_causal_note": "n/a at baseline phase",
+      "confidence": 0.2,
+      "reliability_tier": "B (campaign activity per F1 §3.2)"
+    },
+    {
+      "dun_code": "N21",
+      "dun_name": "Parit Yaani",
+      "region": "Muar-Batu Pahat",
+      "majority": "Malay",
+      "malay_bin": "bin5",
+      "events_window_days": 30,
+      "events_by_type": {
+        "walkabout": 0,
+        "ceramah": 0,
+        "launch": 0,
+        "door_to_door": 0
+      },
+      "events_by_coalition": {
+        "BN": 0,
+        "PH": 0,
+        "PN": 0,
+        "MUDA": 0,
+        "IND": 0
+      },
+      "leader_visits": [],
+      "dap_fb_engagement_proxy": "low",
+      "pas_mosque_surau_penetration_estimate": "low_or_unmeasured",
+      "ustaz_endorsement_count": 0,
+      "reverse_causal_flag": false,
+      "reverse_causal_note": "n/a at baseline phase",
+      "confidence": 0.2,
+      "reliability_tier": "B (campaign activity per F1 §3.2)"
+    },
+    {
+      "dun_code": "N22",
+      "dun_name": "Parit Raja",
+      "region": "Muar-Batu Pahat",
+      "majority": "Malay",
+      "malay_bin": "bin5",
+      "events_window_days": 30,
+      "events_by_type": {
+        "walkabout": 0,
+        "ceramah": 0,
+        "launch": 0,
+        "door_to_door": 0
+      },
+      "events_by_coalition": {
+        "BN": 0,
+        "PH": 0,
+        "PN": 0,
+        "MUDA": 0,
+        "IND": 0
+      },
+      "leader_visits": [],
+      "dap_fb_engagement_proxy": "low",
+      "pas_mosque_surau_penetration_estimate": "low_or_unmeasured",
+      "ustaz_endorsement_count": 0,
+      "reverse_causal_flag": false,
+      "reverse_causal_note": "n/a at baseline phase",
+      "confidence": 0.2,
+      "reliability_tier": "B (campaign activity per F1 §3.2)"
+    },
+    {
+      "dun_code": "N23",
+      "dun_name": "Penggaram",
+      "region": "Muar-Batu Pahat",
+      "majority": "Chinese",
+      "malay_bin": "bin1",
+      "events_window_days": 30,
+      "events_by_type": {
+        "walkabout": 0,
+        "ceramah": 0,
+        "launch": 0,
+        "door_to_door": 0
+      },
+      "events_by_coalition": {
+        "PH": 0,
+        "BN": 0,
+        "PN": 0,
+        "MUDA": 0,
+        "IND": 0
+      },
+      "leader_visits": [],
+      "dap_fb_engagement_proxy": "moderate",
+      "pas_mosque_surau_penetration_estimate": "low_or_unmeasured",
+      "ustaz_endorsement_count": 0,
+      "reverse_causal_flag": false,
+      "reverse_causal_note": "n/a at baseline phase",
+      "confidence": 0.2,
+      "reliability_tier": "B (campaign activity per F1 §3.2)"
+    },
+    {
+      "dun_code": "N24",
+      "dun_name": "Senggarang",
+      "region": "Muar-Batu Pahat",
+      "majority": "Malay",
+      "malay_bin": "bin5",
+      "events_window_days": 30,
+      "events_by_type": {
+        "walkabout": 0,
+        "ceramah": 0,
+        "launch": 0,
+        "door_to_door": 0
+      },
+      "events_by_coalition": {
+        "BN": 0,
+        "PH": 0,
+        "PN": 0,
+        "MUDA": 0,
+        "IND": 0
+      },
+      "leader_visits": [],
+      "dap_fb_engagement_proxy": "low",
+      "pas_mosque_surau_penetration_estimate": "low_or_unmeasured",
+      "ustaz_endorsement_count": 0,
+      "reverse_causal_flag": false,
+      "reverse_causal_note": "n/a at baseline phase",
+      "confidence": 0.2,
+      "reliability_tier": "B (campaign activity per F1 §3.2)"
+    },
+    {
+      "dun_code": "N25",
+      "dun_name": "Rengit",
+      "region": "Muar-Batu Pahat",
+      "majority": "Malay",
+      "malay_bin": "bin5",
+      "events_window_days": 30,
+      "events_by_type": {
+        "walkabout": 0,
+        "ceramah": 0,
+        "launch": 0,
+        "door_to_door": 0
+      },
+      "events_by_coalition": {
+        "BN": 0,
+        "PH": 0,
+        "PN": 0,
+        "MUDA": 0,
+        "IND": 0
+      },
+      "leader_visits": [],
+      "dap_fb_engagement_proxy": "low",
+      "pas_mosque_surau_penetration_estimate": "low_or_unmeasured",
+      "ustaz_endorsement_count": 0,
+      "reverse_causal_flag": false,
+      "reverse_causal_note": "n/a at baseline phase",
+      "confidence": 0.2,
+      "reliability_tier": "B (campaign activity per F1 §3.2)"
+    },
+    {
+      "dun_code": "N26",
+      "dun_name": "Machap",
+      "region": "Mersing-Kluang",
+      "majority": "Malay",
+      "malay_bin": "bin4",
+      "events_window_days": 30,
+      "events_by_type": {
+        "walkabout": 4,
+        "ceramah": 0,
+        "launch": 2,
+        "door_to_door": 0
+      },
+      "events_by_coalition": {
+        "BN": 6,
+        "PH": 0,
+        "PN": 0,
+        "MUDA": 0,
+        "IND": 0
+      },
+      "leader_visits": [
+        "Onn Hafiz Ghazi (own)"
+      ],
+      "dap_fb_engagement_proxy": "low",
+      "pas_mosque_surau_penetration_estimate": "low_or_unmeasured",
+      "ustaz_endorsement_count": 0,
+      "reverse_causal_flag": false,
+      "reverse_causal_note": "n/a at baseline phase",
+      "confidence": 0.4,
+      "reliability_tier": "B (campaign activity per F1 §3.2)"
+    },
+    {
+      "dun_code": "N27",
+      "dun_name": "Layang-Layang",
+      "region": "Mersing-Kluang",
+      "majority": "Malay",
+      "malay_bin": "bin4",
+      "events_window_days": 30,
+      "events_by_type": {
+        "walkabout": 0,
+        "ceramah": 0,
+        "launch": 0,
+        "door_to_door": 0
+      },
+      "events_by_coalition": {
+        "BN": 0,
+        "PH": 0,
+        "PN": 0,
+        "MUDA": 0,
+        "IND": 0
+      },
+      "leader_visits": [],
+      "dap_fb_engagement_proxy": "low",
+      "pas_mosque_surau_penetration_estimate": "low_or_unmeasured",
+      "ustaz_endorsement_count": 0,
+      "reverse_causal_flag": false,
+      "reverse_causal_note": "n/a at baseline phase",
+      "confidence": 0.2,
+      "reliability_tier": "B (campaign activity per F1 §3.2)"
+    },
+    {
+      "dun_code": "N28",
+      "dun_name": "Mengkibol",
+      "region": "Mersing-Kluang",
+      "majority": "Chinese",
+      "malay_bin": "bin1",
+      "events_window_days": 30,
+      "events_by_type": {
+        "walkabout": 0,
+        "ceramah": 0,
+        "launch": 0,
+        "door_to_door": 0
+      },
+      "events_by_coalition": {
+        "PH": 0,
+        "BN": 0,
+        "PN": 0,
+        "MUDA": 0,
+        "IND": 0
+      },
+      "leader_visits": [],
+      "dap_fb_engagement_proxy": "moderate",
+      "pas_mosque_surau_penetration_estimate": "low_or_unmeasured",
+      "ustaz_endorsement_count": 0,
+      "reverse_causal_flag": false,
+      "reverse_causal_note": "n/a at baseline phase",
+      "confidence": 0.2,
+      "reliability_tier": "B (campaign activity per F1 §3.2)"
+    },
+    {
+      "dun_code": "N29",
+      "dun_name": "Mahkota",
+      "region": "Mersing-Kluang",
+      "majority": "Malay",
+      "malay_bin": "bin4",
+      "events_window_days": 30,
+      "events_by_type": {
+        "walkabout": 2,
+        "ceramah": 0,
+        "launch": 1,
+        "door_to_door": 0
+      },
+      "events_by_coalition": {
+        "BN": 3,
+        "PH": 0,
+        "PN": 0,
+        "MUDA": 0,
+        "IND": 0
+      },
+      "leader_visits": [
+        "Onn Hafiz Ghazi",
+        "Liew Chin Tong (PH support, by-elec retro)"
+      ],
+      "dap_fb_engagement_proxy": "low",
+      "pas_mosque_surau_penetration_estimate": "low_or_unmeasured",
+      "ustaz_endorsement_count": 0,
+      "reverse_causal_flag": false,
+      "reverse_causal_note": "n/a at baseline phase",
+      "confidence": 0.4,
+      "reliability_tier": "B (campaign activity per F1 §3.2)"
+    },
+    {
+      "dun_code": "N30",
+      "dun_name": "Paloh",
+      "region": "Mersing-Kluang",
+      "majority": "Chinese",
+      "malay_bin": "bin1",
+      "events_window_days": 30,
+      "events_by_type": {
+        "walkabout": 0,
+        "ceramah": 0,
+        "launch": 0,
+        "door_to_door": 0
+      },
+      "events_by_coalition": {
+        "BN": 0,
+        "PH": 0,
+        "PN": 0,
+        "MUDA": 0,
+        "IND": 0
+      },
+      "leader_visits": [],
+      "dap_fb_engagement_proxy": "moderate",
+      "pas_mosque_surau_penetration_estimate": "low_or_unmeasured",
+      "ustaz_endorsement_count": 0,
+      "reverse_causal_flag": false,
+      "reverse_causal_note": "n/a at baseline phase",
+      "confidence": 0.2,
+      "reliability_tier": "B (campaign activity per F1 §3.2)"
+    },
+    {
+      "dun_code": "N31",
+      "dun_name": "Kahang",
+      "region": "Mersing-Kluang",
+      "majority": "Malay",
+      "malay_bin": "bin4",
+      "events_window_days": 30,
+      "events_by_type": {
+        "walkabout": 0,
+        "ceramah": 0,
+        "launch": 0,
+        "door_to_door": 0
+      },
+      "events_by_coalition": {
+        "BN": 0,
+        "PH": 0,
+        "PN": 0,
+        "MUDA": 0,
+        "IND": 0
+      },
+      "leader_visits": [],
+      "dap_fb_engagement_proxy": "low",
+      "pas_mosque_surau_penetration_estimate": "low_or_unmeasured",
+      "ustaz_endorsement_count": 0,
+      "reverse_causal_flag": false,
+      "reverse_causal_note": "n/a at baseline phase",
+      "confidence": 0.2,
+      "reliability_tier": "B (campaign activity per F1 §3.2)"
+    },
+    {
+      "dun_code": "N32",
+      "dun_name": "Endau",
+      "region": "Mersing-Kluang",
+      "majority": "Malay",
+      "malay_bin": "bin5",
+      "events_window_days": 30,
+      "events_by_type": {
+        "walkabout": 0,
+        "ceramah": 0,
+        "launch": 0,
+        "door_to_door": 0
+      },
+      "events_by_coalition": {
+        "PN": 0,
+        "BN": 0,
+        "PH": 0,
+        "MUDA": 0,
+        "IND": 0
+      },
+      "leader_visits": [],
+      "dap_fb_engagement_proxy": "low",
+      "pas_mosque_surau_penetration_estimate": "low_or_unmeasured",
+      "ustaz_endorsement_count": 0,
+      "reverse_causal_flag": false,
+      "reverse_causal_note": "n/a at baseline phase",
+      "confidence": 0.2,
+      "reliability_tier": "B (campaign activity per F1 §3.2)"
+    },
+    {
+      "dun_code": "N33",
+      "dun_name": "Tenggaroh",
+      "region": "Mersing-Kluang",
+      "majority": "Malay",
+      "malay_bin": "bin4",
+      "events_window_days": 30,
+      "events_by_type": {
+        "walkabout": 0,
+        "ceramah": 0,
+        "launch": 0,
+        "door_to_door": 0
+      },
+      "events_by_coalition": {
+        "BN": 0,
+        "PH": 0,
+        "PN": 0,
+        "MUDA": 0,
+        "IND": 0
+      },
+      "leader_visits": [],
+      "dap_fb_engagement_proxy": "low",
+      "pas_mosque_surau_penetration_estimate": "low_or_unmeasured",
+      "ustaz_endorsement_count": 0,
+      "reverse_causal_flag": false,
+      "reverse_causal_note": "n/a at baseline phase",
+      "confidence": 0.2,
+      "reliability_tier": "B (campaign activity per F1 §3.2)"
+    },
+    {
+      "dun_code": "N34",
+      "dun_name": "Panti",
+      "region": "Mersing-Kluang",
+      "majority": "Malay",
+      "malay_bin": "bin5",
+      "events_window_days": 30,
+      "events_by_type": {
+        "walkabout": 0,
+        "ceramah": 0,
+        "launch": 0,
+        "door_to_door": 0
+      },
+      "events_by_coalition": {
+        "BN": 0,
+        "PH": 0,
+        "PN": 0,
+        "MUDA": 0,
+        "IND": 0
+      },
+      "leader_visits": [],
+      "dap_fb_engagement_proxy": "low",
+      "pas_mosque_surau_penetration_estimate": "low_or_unmeasured",
+      "ustaz_endorsement_count": 0,
+      "reverse_causal_flag": false,
+      "reverse_causal_note": "n/a at baseline phase",
+      "confidence": 0.2,
+      "reliability_tier": "B (campaign activity per F1 §3.2)"
+    },
+    {
+      "dun_code": "N35",
+      "dun_name": "Pasir Raja",
+      "region": "Mersing-Kluang",
+      "majority": "Malay",
+      "malay_bin": "bin5",
+      "events_window_days": 30,
+      "events_by_type": {
+        "walkabout": 0,
+        "ceramah": 0,
+        "launch": 0,
+        "door_to_door": 0
+      },
+      "events_by_coalition": {
+        "BN": 0,
+        "PH": 0,
+        "PN": 0,
+        "MUDA": 0,
+        "IND": 0
+      },
+      "leader_visits": [],
+      "dap_fb_engagement_proxy": "low",
+      "pas_mosque_surau_penetration_estimate": "low_or_unmeasured",
+      "ustaz_endorsement_count": 0,
+      "reverse_causal_flag": false,
+      "reverse_causal_note": "n/a at baseline phase",
+      "confidence": 0.2,
+      "reliability_tier": "B (campaign activity per F1 §3.2)"
+    },
+    {
+      "dun_code": "N36",
+      "dun_name": "Sedili",
+      "region": "Mersing-Kluang",
+      "majority": "Malay",
+      "malay_bin": "bin5",
+      "events_window_days": 30,
+      "events_by_type": {
+        "walkabout": 0,
+        "ceramah": 0,
+        "launch": 0,
+        "door_to_door": 0
+      },
+      "events_by_coalition": {
+        "BN": 0,
+        "PH": 0,
+        "PN": 0,
+        "MUDA": 0,
+        "IND": 0
+      },
+      "leader_visits": [],
+      "dap_fb_engagement_proxy": "low",
+      "pas_mosque_surau_penetration_estimate": "low_or_unmeasured",
+      "ustaz_endorsement_count": 0,
+      "reverse_causal_flag": false,
+      "reverse_causal_note": "n/a at baseline phase",
+      "confidence": 0.2,
+      "reliability_tier": "B (campaign activity per F1 §3.2)"
+    },
+    {
+      "dun_code": "N37",
+      "dun_name": "Johor Lama",
+      "region": "Mersing-Kluang",
+      "majority": "Malay",
+      "malay_bin": "bin5",
+      "events_window_days": 30,
+      "events_by_type": {
+        "walkabout": 0,
+        "ceramah": 0,
+        "launch": 0,
+        "door_to_door": 0
+      },
+      "events_by_coalition": {
+        "BN": 0,
+        "PH": 0,
+        "PN": 0,
+        "MUDA": 0,
+        "IND": 0
+      },
+      "leader_visits": [],
+      "dap_fb_engagement_proxy": "low",
+      "pas_mosque_surau_penetration_estimate": "low_or_unmeasured",
+      "ustaz_endorsement_count": 0,
+      "reverse_causal_flag": false,
+      "reverse_causal_note": "n/a at baseline phase",
+      "confidence": 0.2,
+      "reliability_tier": "B (campaign activity per F1 §3.2)"
+    },
+    {
+      "dun_code": "N38",
+      "dun_name": "Penawar",
+      "region": "JB metro",
+      "majority": "Malay",
+      "malay_bin": "bin5",
+      "events_window_days": 30,
+      "events_by_type": {
+        "walkabout": 0,
+        "ceramah": 0,
+        "launch": 0,
+        "door_to_door": 0
+      },
+      "events_by_coalition": {
+        "BN": 0,
+        "PH": 0,
+        "PN": 0,
+        "MUDA": 0,
+        "IND": 0
+      },
+      "leader_visits": [],
+      "dap_fb_engagement_proxy": "low",
+      "pas_mosque_surau_penetration_estimate": "low_or_unmeasured",
+      "ustaz_endorsement_count": 0,
+      "reverse_causal_flag": false,
+      "reverse_causal_note": "n/a at baseline phase",
+      "confidence": 0.2,
+      "reliability_tier": "B (campaign activity per F1 §3.2)"
+    },
+    {
+      "dun_code": "N39",
+      "dun_name": "Tanjung Surat",
+      "region": "JB metro",
+      "majority": "Malay",
+      "malay_bin": "bin5",
+      "events_window_days": 30,
+      "events_by_type": {
+        "walkabout": 0,
+        "ceramah": 0,
+        "launch": 0,
+        "door_to_door": 0
+      },
+      "events_by_coalition": {
+        "BN": 0,
+        "PH": 0,
+        "PN": 0,
+        "MUDA": 0,
+        "IND": 0
+      },
+      "leader_visits": [],
+      "dap_fb_engagement_proxy": "low",
+      "pas_mosque_surau_penetration_estimate": "low_or_unmeasured",
+      "ustaz_endorsement_count": 0,
+      "reverse_causal_flag": false,
+      "reverse_causal_note": "n/a at baseline phase",
+      "confidence": 0.2,
+      "reliability_tier": "B (campaign activity per F1 §3.2)"
+    },
+    {
+      "dun_code": "N40",
+      "dun_name": "Tiram",
+      "region": "JB metro",
+      "majority": "Malay",
+      "malay_bin": "bin3",
+      "events_window_days": 30,
+      "events_by_type": {
+        "walkabout": 0,
+        "ceramah": 0,
+        "launch": 0,
+        "door_to_door": 0
+      },
+      "events_by_coalition": {
+        "BN": 0,
+        "PH": 0,
+        "PN": 0,
+        "MUDA": 0,
+        "IND": 0
+      },
+      "leader_visits": [],
+      "dap_fb_engagement_proxy": "low",
+      "pas_mosque_surau_penetration_estimate": "low_or_unmeasured",
+      "ustaz_endorsement_count": 0,
+      "reverse_causal_flag": false,
+      "reverse_causal_note": "n/a at baseline phase",
+      "confidence": 0.2,
+      "reliability_tier": "B (campaign activity per F1 §3.2)"
+    },
+    {
+      "dun_code": "N41",
+      "dun_name": "Puteri Wangsa",
+      "region": "JB metro",
+      "majority": "Mixed",
+      "malay_bin": "bin2",
+      "events_window_days": 30,
+      "events_by_type": {
+        "walkabout": 0,
+        "ceramah": 0,
+        "launch": 0,
+        "door_to_door": 0
+      },
+      "events_by_coalition": {
+        "MUDA": 0,
+        "BN": 0,
+        "PH": 0,
+        "PN": 0,
+        "IND": 0
+      },
+      "leader_visits": [],
+      "dap_fb_engagement_proxy": "low",
+      "pas_mosque_surau_penetration_estimate": "low_or_unmeasured",
+      "ustaz_endorsement_count": 0,
+      "reverse_causal_flag": false,
+      "reverse_causal_note": "n/a at baseline phase",
+      "confidence": 0.2,
+      "reliability_tier": "B (campaign activity per F1 §3.2)"
+    },
+    {
+      "dun_code": "N42",
+      "dun_name": "Johor Jaya",
+      "region": "JB metro",
+      "majority": "Chinese",
+      "malay_bin": "bin1",
+      "events_window_days": 30,
+      "events_by_type": {
+        "walkabout": 0,
+        "ceramah": 0,
+        "launch": 0,
+        "door_to_door": 0
+      },
+      "events_by_coalition": {
+        "PH": 0,
+        "BN": 0,
+        "PN": 0,
+        "MUDA": 0,
+        "IND": 0
+      },
+      "leader_visits": [],
+      "dap_fb_engagement_proxy": "moderate",
+      "pas_mosque_surau_penetration_estimate": "low_or_unmeasured",
+      "ustaz_endorsement_count": 0,
+      "reverse_causal_flag": false,
+      "reverse_causal_note": "n/a at baseline phase",
+      "confidence": 0.2,
+      "reliability_tier": "B (campaign activity per F1 §3.2)"
+    },
+    {
+      "dun_code": "N43",
+      "dun_name": "Permas",
+      "region": "JB metro",
+      "majority": "Mixed",
+      "malay_bin": "bin2",
+      "events_window_days": 30,
+      "events_by_type": {
+        "walkabout": 0,
+        "ceramah": 0,
+        "launch": 0,
+        "door_to_door": 0
+      },
+      "events_by_coalition": {
+        "BN": 0,
+        "PH": 0,
+        "PN": 0,
+        "MUDA": 0,
+        "IND": 0
+      },
+      "leader_visits": [],
+      "dap_fb_engagement_proxy": "low",
+      "pas_mosque_surau_penetration_estimate": "low_or_unmeasured",
+      "ustaz_endorsement_count": 0,
+      "reverse_causal_flag": false,
+      "reverse_causal_note": "n/a at baseline phase",
+      "confidence": 0.2,
+      "reliability_tier": "B (campaign activity per F1 §3.2)"
+    },
+    {
+      "dun_code": "N44",
+      "dun_name": "Larkin",
+      "region": "JB metro",
+      "majority": "Mixed",
+      "malay_bin": "bin2",
+      "events_window_days": 30,
+      "events_by_type": {
+        "walkabout": 0,
+        "ceramah": 0,
+        "launch": 0,
+        "door_to_door": 0
+      },
+      "events_by_coalition": {
+        "BN": 0,
+        "PH": 0,
+        "PN": 0,
+        "MUDA": 0,
+        "IND": 0
+      },
+      "leader_visits": [],
+      "dap_fb_engagement_proxy": "low",
+      "pas_mosque_surau_penetration_estimate": "low_or_unmeasured",
+      "ustaz_endorsement_count": 0,
+      "reverse_causal_flag": false,
+      "reverse_causal_note": "n/a at baseline phase",
+      "confidence": 0.2,
+      "reliability_tier": "B (campaign activity per F1 §3.2)"
+    },
+    {
+      "dun_code": "N45",
+      "dun_name": "Stulang",
+      "region": "JB metro",
+      "majority": "Chinese",
+      "malay_bin": "bin1",
+      "events_window_days": 30,
+      "events_by_type": {
+        "walkabout": 0,
+        "ceramah": 0,
+        "launch": 0,
+        "door_to_door": 0
+      },
+      "events_by_coalition": {
+        "PH": 0,
+        "BN": 0,
+        "PN": 0,
+        "MUDA": 0,
+        "IND": 0
+      },
+      "leader_visits": [],
+      "dap_fb_engagement_proxy": "moderate",
+      "pas_mosque_surau_penetration_estimate": "low_or_unmeasured",
+      "ustaz_endorsement_count": 0,
+      "reverse_causal_flag": false,
+      "reverse_causal_note": "n/a at baseline phase",
+      "confidence": 0.2,
+      "reliability_tier": "B (campaign activity per F1 §3.2)"
+    },
+    {
+      "dun_code": "N46",
+      "dun_name": "Perling",
+      "region": "JB metro",
+      "majority": "Chinese",
+      "malay_bin": "bin1",
+      "events_window_days": 30,
+      "events_by_type": {
+        "walkabout": 1,
+        "ceramah": 0,
+        "launch": 0,
+        "door_to_door": 0
+      },
+      "events_by_coalition": {
+        "PH": 1,
+        "BN": 0,
+        "PN": 0,
+        "MUDA": 0,
+        "IND": 0
+      },
+      "leader_visits": [
+        "Liew Chin Tong (own)"
+      ],
+      "dap_fb_engagement_proxy": "moderate",
+      "pas_mosque_surau_penetration_estimate": "low_or_unmeasured",
+      "ustaz_endorsement_count": 0,
+      "reverse_causal_flag": false,
+      "reverse_causal_note": "n/a at baseline phase",
+      "confidence": 0.4,
+      "reliability_tier": "B (campaign activity per F1 §3.2)"
+    },
+    {
+      "dun_code": "N47",
+      "dun_name": "Kempas",
+      "region": "JB metro",
+      "majority": "Mixed",
+      "malay_bin": "bin2",
+      "events_window_days": 30,
+      "events_by_type": {
+        "walkabout": 0,
+        "ceramah": 0,
+        "launch": 0,
+        "door_to_door": 0
+      },
+      "events_by_coalition": {
+        "BN": 0,
+        "PH": 0,
+        "PN": 0,
+        "MUDA": 0,
+        "IND": 0
+      },
+      "leader_visits": [],
+      "dap_fb_engagement_proxy": "low",
+      "pas_mosque_surau_penetration_estimate": "low_or_unmeasured",
+      "ustaz_endorsement_count": 0,
+      "reverse_causal_flag": false,
+      "reverse_causal_note": "n/a at baseline phase",
+      "confidence": 0.2,
+      "reliability_tier": "B (campaign activity per F1 §3.2)"
+    },
+    {
+      "dun_code": "N48",
+      "dun_name": "Skudai",
+      "region": "JB metro",
+      "majority": "Chinese",
+      "malay_bin": "bin1",
+      "events_window_days": 30,
+      "events_by_type": {
+        "walkabout": 1,
+        "ceramah": 0,
+        "launch": 0,
+        "door_to_door": 0
+      },
+      "events_by_coalition": {
+        "PH": 1,
+        "BN": 0,
+        "PN": 0,
+        "MUDA": 0,
+        "IND": 0
+      },
+      "leader_visits": [
+        "Anthony Loke (federal)"
+      ],
+      "dap_fb_engagement_proxy": "moderate",
+      "pas_mosque_surau_penetration_estimate": "low_or_unmeasured",
+      "ustaz_endorsement_count": 0,
+      "reverse_causal_flag": false,
+      "reverse_causal_note": "n/a at baseline phase",
+      "confidence": 0.4,
+      "reliability_tier": "B (campaign activity per F1 §3.2)"
+    },
+    {
+      "dun_code": "N49",
+      "dun_name": "Kota Iskandar",
+      "region": "JB metro",
+      "majority": "Malay",
+      "malay_bin": "bin3",
+      "events_window_days": 30,
+      "events_by_type": {
+        "walkabout": 0,
+        "ceramah": 0,
+        "launch": 0,
+        "door_to_door": 0
+      },
+      "events_by_coalition": {
+        "BN": 0,
+        "PH": 0,
+        "PN": 0,
+        "MUDA": 0,
+        "IND": 0
+      },
+      "leader_visits": [],
+      "dap_fb_engagement_proxy": "low",
+      "pas_mosque_surau_penetration_estimate": "low_or_unmeasured",
+      "ustaz_endorsement_count": 0,
+      "reverse_causal_flag": false,
+      "reverse_causal_note": "n/a at baseline phase",
+      "confidence": 0.2,
+      "reliability_tier": "B (campaign activity per F1 §3.2)"
+    },
+    {
+      "dun_code": "N50",
+      "dun_name": "Bukit Permai",
+      "region": "JB metro",
+      "majority": "Mixed",
+      "malay_bin": "bin2",
+      "events_window_days": 30,
+      "events_by_type": {
+        "walkabout": 0,
+        "ceramah": 0,
+        "launch": 0,
+        "door_to_door": 0
+      },
+      "events_by_coalition": {
+        "BN": 0,
+        "PH": 0,
+        "PN": 0,
+        "MUDA": 0,
+        "IND": 0
+      },
+      "leader_visits": [],
+      "dap_fb_engagement_proxy": "low",
+      "pas_mosque_surau_penetration_estimate": "low_or_unmeasured",
+      "ustaz_endorsement_count": 0,
+      "reverse_causal_flag": false,
+      "reverse_causal_note": "n/a at baseline phase",
+      "confidence": 0.2,
+      "reliability_tier": "B (campaign activity per F1 §3.2)"
+    },
+    {
+      "dun_code": "N51",
+      "dun_name": "Bukit Batu",
+      "region": "JB metro",
+      "majority": "Mixed",
+      "malay_bin": "bin2",
+      "events_window_days": 30,
+      "events_by_type": {
+        "walkabout": 0,
+        "ceramah": 0,
+        "launch": 0,
+        "door_to_door": 0
+      },
+      "events_by_coalition": {
+        "PH": 0,
+        "BN": 0,
+        "PN": 0,
+        "MUDA": 0,
+        "IND": 0
+      },
+      "leader_visits": [],
+      "dap_fb_engagement_proxy": "low",
+      "pas_mosque_surau_penetration_estimate": "low_or_unmeasured",
+      "ustaz_endorsement_count": 0,
+      "reverse_causal_flag": false,
+      "reverse_causal_note": "n/a at baseline phase",
+      "confidence": 0.2,
+      "reliability_tier": "B (campaign activity per F1 §3.2)"
+    },
+    {
+      "dun_code": "N52",
+      "dun_name": "Senai",
+      "region": "JB metro",
+      "majority": "Chinese",
+      "malay_bin": "bin1",
+      "events_window_days": 30,
+      "events_by_type": {
+        "walkabout": 0,
+        "ceramah": 0,
+        "launch": 0,
+        "door_to_door": 0
+      },
+      "events_by_coalition": {
+        "PH": 0,
+        "BN": 0,
+        "PN": 0,
+        "MUDA": 0,
+        "IND": 0
+      },
+      "leader_visits": [],
+      "dap_fb_engagement_proxy": "moderate",
+      "pas_mosque_surau_penetration_estimate": "low_or_unmeasured",
+      "ustaz_endorsement_count": 0,
+      "reverse_causal_flag": false,
+      "reverse_causal_note": "n/a at baseline phase",
+      "confidence": 0.2,
+      "reliability_tier": "B (campaign activity per F1 §3.2)"
+    },
+    {
+      "dun_code": "N53",
+      "dun_name": "Benut",
+      "region": "JB metro",
+      "majority": "Malay",
+      "malay_bin": "bin5",
+      "events_window_days": 30,
+      "events_by_type": {
+        "walkabout": 0,
+        "ceramah": 0,
+        "launch": 1,
+        "door_to_door": 0
+      },
+      "events_by_coalition": {
+        "BN": 1,
+        "PH": 0,
+        "PN": 0,
+        "MUDA": 0,
+        "IND": 0
+      },
+      "leader_visits": [
+        "Hasni Mohammad (own)"
+      ],
+      "dap_fb_engagement_proxy": "low",
+      "pas_mosque_surau_penetration_estimate": "low_or_unmeasured",
+      "ustaz_endorsement_count": 0,
+      "reverse_causal_flag": false,
+      "reverse_causal_note": "n/a at baseline phase",
+      "confidence": 0.4,
+      "reliability_tier": "B (campaign activity per F1 §3.2)"
+    },
+    {
+      "dun_code": "N54",
+      "dun_name": "Pulai Sebatang",
+      "region": "JB metro",
+      "majority": "Malay",
+      "malay_bin": "bin5",
+      "events_window_days": 30,
+      "events_by_type": {
+        "walkabout": 0,
+        "ceramah": 0,
+        "launch": 0,
+        "door_to_door": 0
+      },
+      "events_by_coalition": {
+        "BN": 0,
+        "PH": 0,
+        "PN": 0,
+        "MUDA": 0,
+        "IND": 0
+      },
+      "leader_visits": [],
+      "dap_fb_engagement_proxy": "low",
+      "pas_mosque_surau_penetration_estimate": "low_or_unmeasured",
+      "ustaz_endorsement_count": 0,
+      "reverse_causal_flag": false,
+      "reverse_causal_note": "n/a at baseline phase",
+      "confidence": 0.2,
+      "reliability_tier": "B (campaign activity per F1 §3.2)"
+    },
+    {
+      "dun_code": "N55",
+      "dun_name": "Pekan Nanas",
+      "region": "JB metro",
+      "majority": "Chinese",
+      "malay_bin": "bin1",
+      "events_window_days": 30,
+      "events_by_type": {
+        "walkabout": 0,
+        "ceramah": 0,
+        "launch": 0,
+        "door_to_door": 0
+      },
+      "events_by_coalition": {
+        "BN": 0,
+        "PH": 0,
+        "PN": 0,
+        "MUDA": 0,
+        "IND": 0
+      },
+      "leader_visits": [],
+      "dap_fb_engagement_proxy": "moderate",
+      "pas_mosque_surau_penetration_estimate": "low_or_unmeasured",
+      "ustaz_endorsement_count": 0,
+      "reverse_causal_flag": false,
+      "reverse_causal_note": "n/a at baseline phase",
+      "confidence": 0.2,
+      "reliability_tier": "B (campaign activity per F1 §3.2)"
+    },
+    {
+      "dun_code": "N56",
+      "dun_name": "Kukup",
+      "region": "JB metro",
+      "majority": "Malay",
+      "malay_bin": "bin5",
+      "events_window_days": 30,
+      "events_by_type": {
+        "walkabout": 0,
+        "ceramah": 0,
+        "launch": 0,
+        "door_to_door": 0
+      },
+      "events_by_coalition": {
+        "BN": 0,
+        "PH": 0,
+        "PN": 0,
+        "MUDA": 0,
+        "IND": 0
+      },
+      "leader_visits": [],
+      "dap_fb_engagement_proxy": "low",
+      "pas_mosque_surau_penetration_estimate": "low_or_unmeasured",
+      "ustaz_endorsement_count": 0,
+      "reverse_causal_flag": false,
+      "reverse_causal_note": "n/a at baseline phase",
+      "confidence": 0.2,
+      "reliability_tier": "B (campaign activity per F1 §3.2)"
+    }
+  ],
+  "totals_by_coalition": {
+    "BN": 11,
+    "PH": 2,
+    "PN": 3,
+    "MUDA": 0
+  },
+  "totals_by_event_type": {
+    "walkabout": 9,
+    "ceramah": 3,
+    "launch": 4,
+    "door_to_door": 0
+  },
+  "reverse_causal_flagged_seats": [],
+  "limitations": [
+    "v2.2 §4.6 #1: vision-model crowd-counting pipeline not implemented in POC; counts are public-reporting bytes only.",
+    "v2.2 §4.6 #3: private campaign activity (WhatsApp groups, closed Telegram) out of scope.",
+    "v2.2 §4.6 #2: reverse-causal flag deferred until campaign phase; baseline counts insufficient to detect contradiction."
+  ],
+  "sources": [
+    "Wikipedia 2024 Mahkota by-election",
+    "Wikipedia 2023 Simpang Jeram by-election",
+    "Malay Mail 2024-09-09: 'Johor DAP sees Mahkota by-election as crucial'",
+    "PAS official transcript Hadi Awang Muar ceramah",
+    "The Star / Bernama Onn Hafiz public-engagement reporting 2025-2026"
+  ]
+}
